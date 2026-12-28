@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="canonical" href="https://pageofpain.github.io/">
+<title>Page of Pain: the platformer where your guide lies</title>
+<meta name="description" content="A free rage platformer for Windows. 200 levels, 20 worlds, 20 bosses and one guide who lies to you. Play the first trap right on the page.">
+<meta name="theme-color" content="#2a0614">
+<meta property="og:type" content="website"><meta property="og:title" content="Page of Pain"><meta property="og:description" content="200 levels. One guide. He's lying.">
+<meta property="og:url" content="https://pageofpain.github.io/">
+<meta property="og:image" content="https://pageofpain.github.io/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png"><link rel="stylesheet" href="simple.css">
+<script type="module" src="simple.js"></script></head>
+<body>
+<a class="skip" href="#download">Skip to the download</a>
+<header><a class="home" href="#top"><img src="img/icon.png" alt="Page of Pain" width="48" height="48"></a><a class="btn small" href="#download">Get the game</a></header>
+<main>
+  <section id="top" class="hero">
+    <h1 class="sr">Page of Pain</h1>
+    <canvas id="game" tabindex="0" aria-label="A small playable level built from the letters of the title. Arrow keys to walk, Space to jump. You can skip it and scroll on."></canvas>
+    <div class="bubble" id="bubble" hidden><img src="img/bro_lie.svg" alt="" width="56" height="56"><span></span></div>
+    <div class="pitch">
+      <p class="lead">200 levels. One guide. He's lying.</p>
+      <p class="keys"><span class="pc">You're already playing. Arrow keys to walk, Space to jump, reach the door.</span><span class="touch">You're already playing. Reach the door.</span></p>
+    </div>
+    <div class="pad" aria-hidden="true"><button tabindex="-1" data-k="l"><svg viewBox="0 0 40 40"><path d="M25 8L12 20L25 32"/></svg></button><button tabindex="-1" data-k="r"><svg viewBox="0 0 40 40"><path d="M15 8L28 20L15 32"/></svg></button><button tabindex="-1" data-k="j" class="jump">Jump</button></div>
+  </section>
+
+  <section id="worlds" class="journey" aria-label="Eight of the twenty worlds">
+    <div class="stage">
+      <article class="layer" data-side="-1">
+        <div class="bg" style="background-image:url(img/world-2.jpg)"></div>
+        <div class="door" aria-hidden="true"><div class="leaf"><i></i></div></div>
+        <img class="beast" src="img/stapler.png" alt="">
+        <div class="about"><h3 class="cut">Office of Pain</h3><p class="lv">Levels 11 to 20</p><p>Paper cuts. Staples. Pop quizzes. Bro is your manager now.</p></div>
+        <figure class="says"><img src="img/bro_lie.svg" alt="Bro says" width="64" height="64"><blockquote>It's an office. What could possibly hurt you?</blockquote></figure>
+      </article>
+      <article class="layer" data-side="1">
+        <div class="bg" style="background-image:url(img/world-3.jpg)"></div>
+        <div class="door" aria-hidden="true"><div class="leaf"><i></i></div></div>
+        <img class="beast" src="img/drop.png" alt="">
+        <div class="about"><h3 class="cut">Ink Swamp</h3><p class="lv">Levels 21 to 30</p><p>Everything drips here. Bro says it's washable.</p></div>
+        <figure class="says"><img src="img/bro_lie.svg" alt="Bro says" width="64" height="64"><blockquote>Relax. The ink is washable.</blockquote></figure>
+      </article>
+      <article class="layer" data-side="-1">
+        <div class="bg" style="background-image:url(img/world-7.jpg)"></div>
+        <div class="door" aria-hidden="true"><div class="leaf"><i></i></div></div>
+        <img class="beast" src="img/foe_d0.png" alt="">
+        <div class="about"><h3 class="cut">Shadow Town</h3><p class="lv">Levels 61 to 70</p><p>Nobody walks here at night. Somebody walks behind you.</p></div>
+        <figure class="says"><img src="img/bro_lie.svg" alt="Bro says" width="64" height="64"><blockquote>That's just your shadow. It's supposed to do that.</blockquote></figure>
+      </article>
+      <article class="layer" data-side="1">
+        <div class="bg" style="background-image:url(img/world-9.jpg)"></div>
+        <div class="door" aria-hidden="true"><div class="leaf"><i></i></div></div>
+        <img class="beast" src="img/saw.png" alt="">
+        <div class="about"><h3 class="cut">Blade Jungle</h3><p class="lv">Levels 81 to 90</p><p>Gerald the saw went on holiday here. He liked it. He stayed.</p></div>
+        <figure class="says"><img src="img/bro_lie.svg" alt="Bro says" width="64" height="64"><blockquote>No wild animals here. Only wild furniture.</blockquote></figure>
+      </article>
+      <article class="layer" data-side="-1">
+        <div class="bg" style="background-image:url(img/world-11.jpg)"></div>
+        <div class="door" aria-hidden="true"><div class="leaf"><i></i></div></div>
+        <img class="beast" src="img/foe_b0.png" alt="">
+        <div class="about"><h3 class="cut">Monster Cave</h3><p class="lv">Levels 101 to 110</p><p>The doodles are alive. They're hungry, too.</p></div>
+        <figure class="says"><img src="img/bro_lie.svg" alt="Bro says" width="64" height="64"><blockquote>Those little guys? Friendly. Go say hi.</blockquote></figure>
+      </article>
+      <article class="layer" data-side="1">
+        <div class="bg" style="background-image:url(img/world-15.jpg)"></div>
+        <div class="door" aria-hidden="true"><div class="leaf"><i></i></div></div>
+        <img class="beast" src="img/spike.png" alt="">
+        <div class="about"><h3 class="cut">Opposite Day</h3><p class="lv">Levels 141 to 150</p><p>Spikes are pillows. Saws are trampolines. The floor wants you dead.</p></div>
+        <figure class="says"><img src="img/bro_lie.svg" alt="Bro says" width="64" height="64"><blockquote>Stay on the nice flat floor. Keep away from the spikes.</blockquote></figure>
+      </article>
+      <article class="layer" data-side="-1">
+        <div class="bg" style="background-image:url(img/world-18.jpg)"></div>
+        <div class="door" aria-hidden="true"><div class="leaf"><i></i></div></div>
+        <img class="beast" src="img/gadget_r.png" alt="">
+        <div class="about"><h3 class="cut">Space Dump</h3><p class="lv">Levels 171 to 180</p><p>All the trash from every planet. Plus one bro.</p></div>
+        <figure class="says"><img src="img/bro_lie.svg" alt="Bro says" width="64" height="64"><blockquote>In space nobody can hear you scream. I checked. Twice.</blockquote></figure>
+      </article>
+      <article class="layer" data-side="1">
+        <div class="bg" style="background-image:url(img/world-20.jpg)"></div>
+        <div class="door" aria-hidden="true"><div class="leaf"><i></i></div></div>
+        <img class="beast" src="img/bosssaw.png" alt="">
+        <div class="about"><h3 class="cut">Bro's Castle</h3><p class="lv">Levels 191 to 200</p><p>The last ten levels. Then Bro himself.</p></div>
+        <figure class="says"><img src="img/bro_real.svg" alt="Bro says" width="64" height="64"><blockquote>Real talk: turn back. Please.</blockquote></figure>
+      </article>
+      <article class="layer bro" id="bro">
+        <div class="bg" style="background-image:url(img/world-1.jpg)"></div>
+        <div class="face"><img class="head" src="img/bro_lie.svg" alt="Bro with his shades on" width="320" height="320"><img class="shades" src="img/shades.svg" alt=""></div>
+        <div class="talk"><h2 class="cut">Meet Bro</h2><blockquote id="line" aria-live="polite">This game is easy. You'll finish it tonight.</blockquote>
+          <button class="btn" id="pull">Take his shades off</button>
+          <p>Shades on, he's lying. Shades off, believe him.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="download" class="get">
+    <div class="lane"><button class="runner" id="runner" aria-label="Catch the door"><img src="img/door.png" alt="" width="102" height="256"></button><p id="taunt" aria-live="polite">The door runs away. The button doesn't.</p></div>
+    <div class="offer">
+      <h2 class="cut">Get in trouble</h2>
+      <a class="btn big" href="https://github.com/pageofpain/pageofpain.github.io/releases/latest/download/PageOfPain-Setup.exe">Download for Windows</a>
+      <p>Free, 37 MB. Works on 64-bit Windows 10 and 11.</p>
+      <p>The Android version is coming to Google Play.</p>
+    </div>
+    <div class="help">
+      <div><h3>Installing</h3><ol><li>Open PageOfPain-Setup.exe.</li><li>Windows may say "Windows protected your PC", because we're a new, small team. If you downloaded the file from this page, choose More info, then Run anyway.</li><li>Press OK. The game starts by itself.</li></ol><p>To remove it, open Windows Settings, then Apps, then Page of Pain, and choose Uninstall.</p></div>
+      <div><h3>Controls</h3><dl><dt>Walk</dt><dd>Arrow keys, or A and D</dd><dt>Jump</dt><dd>Space</dd><dt>Restart</dt><dd>R</dd><dt>Pause</dt><dd>Esc</dd><dt>Window mode</dt><dd>Alt + Enter</dd></dl></div>
+      <div><h3>Making a video?</h3><p>Record it, stream it, post it. Tag @pageofpaingame and tell us your death count.</p><p class="links"><a href="https://www.youtube.com/@pageofpaingame">YouTube</a><a href="https://www.instagram.com/pageofpaingame/">Instagram</a><a href="privacy.html">Privacy</a></p></div>
+    </div>
+  </section>
+</main>
+</body></html>

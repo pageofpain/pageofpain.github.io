@@ -1,0 +1,71 @@
+:root{--night:#1c0412;--blood:#4a0a1e;--hot:#ce2c2e;--cream:#ffecce;--bro:#f9c735;--ink:#172153;--dh:46svh;--cy:54%}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;background:var(--night)}
+body{color:var(--cream);font:400 1.125rem/1.5 "Trebuchet MS","Lucida Grande","Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+a{color:inherit}.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;z-index:20;left:12px;top:12px;background:var(--cream);color:var(--night);padding:10px 16px}
+:focus-visible{outline:4px solid #7896e8;outline-offset:4px}
+.btn{display:inline-block;font:700 1.25rem/1 "Trebuchet MS","Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bro);border:4px solid var(--night);border-radius:10px;padding:16px 24px;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 var(--night)}
+.btn:hover{background:#ffd95e}.btn:active{transform:translateY(5px);box-shadow:0 1px 0 var(--night)}
+.btn.small{font-size:1rem;padding:11px 16px;box-shadow:0 4px 0 var(--night)}.btn.big{font-size:clamp(1.4rem,2.4vw,2rem);padding:24px 36px}
+header{position:fixed;z-index:10;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:max(14px,env(safe-area-inset-top)) clamp(14px,3vw,36px) 0;pointer-events:none}
+header a{pointer-events:auto}.home img{display:block;border-radius:12px}
+
+/* cut-out lettering, drawn by letters.js */
+.cut{display:flex;flex-wrap:wrap;gap:0 .22em;font-size:var(--size,3.4rem);line-height:1}
+.word{display:block;height:1.2em}.word svg{height:100%;display:block;overflow:visible}
+.word path{fill:none;stroke-linejoin:round;stroke-linecap:round}.le{stroke:var(--night);stroke-width:31}.lf{stroke:var(--cream);stroke-width:16}
+
+.hero{position:relative;height:100vh;height:100svh;overflow:hidden;background:url(img/world-1.jpg) 50%/cover}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(transparent,var(--night));pointer-events:none}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}canvas:focus-visible{outline-offset:-6px}
+.pitch{position:absolute;z-index:2;inset:auto 0 0;padding:0 20px clamp(24px,6vh,64px);text-align:center;pointer-events:none}
+.lead{font-size:clamp(1.5rem,3vw,2.5rem);font-weight:700;line-height:1.2;text-wrap:balance}.keys{margin-top:8px}
+.touch,.pad{display:none}
+.bubble{position:absolute;z-index:3;top:14%;left:50%;translate:-50%;display:flex;align-items:center;gap:12px;max-width:min(88vw,460px);width:max-content;background:var(--cream);color:var(--night);font-weight:700;line-height:1.3;padding:10px 20px 10px 12px;border:4px solid var(--night);border-radius:14px}.bubble[hidden]{display:none}
+
+.journey{position:relative}.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--night)}
+.layer{position:absolute;inset:0;transform-origin:50% var(--cy);visibility:hidden}
+.bg{position:absolute;inset:0;background-size:cover;background-position:50%;--w:calc(var(--dh)*.42);--a:calc(50% - var(--w)/2);--b:calc(50% + var(--w)/2);--t:calc(var(--cy) - var(--dh)/2);--u:calc(var(--cy) + var(--dh)/2)}
+.layer:not(.bro) .bg{clip-path:polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,var(--a) var(--t),var(--b) var(--t),var(--b) var(--u),var(--a) var(--u),var(--a) var(--t))}
+.door{position:absolute;left:50%;top:var(--cy);height:var(--dh);width:calc(var(--dh)*.42);transform:translate(-50%,-50%);perspective:calc(var(--dh)*2.4);outline:max(5px,.9svh) solid var(--cream);box-shadow:0 0 0 max(10px,1.7svh) var(--night)}
+.leaf{height:100%;background:#fbd984;border:max(4px,.7svh) solid var(--ink);transform-origin:0 50%}
+.leaf::before{content:"";position:absolute;left:12%;right:12%;top:7%;height:max(4px,.7svh);background:var(--ink)}.leaf i{position:absolute;right:12%;top:52%;width:12%;aspect-ratio:1;border-radius:50%;background:var(--ink)}
+.beast{position:absolute;left:50%;top:var(--cy);width:min(26vw,32svh);height:min(26vw,32svh);margin:calc(min(26vw,32svh)/-2);object-fit:contain;transform:scale(0)}
+.about{--size:clamp(2.6rem,4.6vw,5rem);position:absolute;left:clamp(20px,5vw,96px);top:20%;width:min(33vw,520px);text-shadow:0 2px 0 var(--night)}
+.about p{margin-top:12px;font-size:1.25rem;max-width:26em}.about .lv{font-weight:700;color:var(--bro)}
+.says{position:absolute;right:clamp(20px,5vw,96px);bottom:16%;width:min(28vw,400px);display:flex;gap:14px;align-items:center}.says img{flex:none}
+blockquote{background:var(--cream);color:var(--night);font-weight:700;line-height:1.35;padding:14px 18px;border:4px solid var(--night);border-radius:14px}
+.bro{display:flex;align-items:center;justify-content:center;gap:clamp(24px,6vw,110px);padding:90px 5vw 40px}
+.face{position:relative;flex:none;width:min(38vw,56svh)}.face .head{width:100%;height:auto;display:block}
+.shades{position:absolute;left:14%;top:37%;width:71.5%;opacity:0}.off .shades{animation:fling .9s cubic-bezier(.2,.7,.5,1)}
+@keyframes fling{0%{opacity:1}70%{opacity:1}100%{opacity:0;transform:translate(90%,-240%) rotate(260deg)}}
+.talk{position:relative;--size:clamp(3rem,6vw,6rem);max-width:560px}.talk blockquote{font-size:1.4rem;margin:18px 0 24px;min-height:4.2em;display:flex;align-items:center}.talk p{margin-top:22px}
+
+.get{position:relative;background:linear-gradient(var(--blood),var(--night) 60%);padding:clamp(70px,12vh,130px) clamp(20px,6vw,110px) 60px}
+.offer{--size:clamp(2.8rem,6.6vw,6.2rem);min-height:360px}.offer .btn{margin:28px 0 20px}.offer p{font-size:1.2rem}
+.lane{position:absolute;right:clamp(20px,6vw,110px);top:clamp(70px,12vh,130px);width:min(32vw,440px);height:350px}
+.runner{position:absolute;left:calc(50% - 46px);top:46px;padding:0;border:0;background:none;cursor:pointer;transition:transform .28s cubic-bezier(.3,1.5,.6,1)}.runner img{display:block;height:230px;width:auto}.runner.ate img{height:250px}
+#taunt{position:absolute;inset:auto 0 0;text-align:center;font-weight:700}
+.help{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:clamp(28px,5vw,80px);margin-top:clamp(56px,10vh,110px);line-height:1.55}
+.help h3{font-size:1.4rem;margin-bottom:10px;color:var(--bro)}.help ol{padding-left:1.2em}.help li,.help p+p,.help ol+p{margin-top:8px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px}dd{margin:0}dt{font-weight:700}.links a{display:inline-block;margin-right:20px;padding:8px 0;font-weight:700}
+
+@media (max-width:760px),(max-aspect-ratio:1/1){
+  :root{--dh:34svh;--cy:50%}
+  .about{left:20px;right:20px;top:max(76px,9svh);width:auto;--size:2.5rem}.about p{font-size:1.05rem;margin-top:6px}
+  .beast{width:40vw;height:40vw;margin:-20vw}.says{left:20px;right:20px;bottom:6svh;width:auto}
+  .bro{flex-direction:column;gap:18px;padding:70px 20px 20px}.face{width:min(56vw,30svh)}.talk{width:100%;--size:3rem}.talk blockquote{font-size:1.15rem;margin:12px 0 16px}.talk p{margin-top:16px}
+  .lane{position:relative;right:auto;top:auto;width:100%;height:330px;margin-top:40px}.runner{top:10px}
+  .get{display:flex;flex-direction:column}.offer{order:-1;min-height:0}.help{grid-template-columns:1fr}
+}
+@media (pointer:coarse){.pc{display:none}.touch{display:inline}.pitch{bottom:132px;padding-bottom:0}
+  .pad{display:flex;gap:14px;position:absolute;z-index:4;inset:auto 18px max(24px,env(safe-area-inset-bottom))}
+  .pad button{width:84px;height:84px;border-radius:18px;border:4px solid var(--night);background:var(--cream);color:var(--night);font:700 1.2rem "Trebuchet MS",Roboto,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}.pad .jump{margin-left:auto;width:120px;background:var(--bro)}.pad button.on{transform:translateY(4px)}
+  .pad svg{width:44px;fill:none;stroke:currentColor;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}}
+/* no flying camera: the worlds become a plain list */
+.calm .stage{position:static;height:auto;overflow:visible}.calm .layer{position:relative;visibility:visible;min-height:100svh}.calm .leaf{transform:none}.calm .beast{transform:translateX(24vw)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.off .shades{animation:none}.runner{transition:none}}
+.share header,.share .keys{display:none}
+/* a phone held sideways: the words go up out of the way of the buttons */
+@media (pointer:coarse) and (max-height:500px) and (min-aspect-ratio:1/1){.pitch{bottom:20px;padding:0 160px 0 230px}.keys{display:none}.lead{font-size:1.15rem}.pad button{width:68px;height:68px}.pad .jump{width:100px}}
